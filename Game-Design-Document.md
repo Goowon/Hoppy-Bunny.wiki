@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of this game is to get as far as you can by dodging the randomly generated obstacles. Your avatar will automatically fall but you can tap the screen in order to give it a jump. 
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+This is a real time reaction game.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+This is an infinite runner so you would not be creating many levels but rather you would procedurally generate obstacles within a certain range so as to not create an unwinnable scenario. The difficulty does not increase over time however as it is already difficult. 
 
 [Back to top ^](#)
 
@@ -35,10 +35,10 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+There is only one screen where the avatar is loaded and you fall right away. If you die there is a restart button that will reset the scene so you can play again.
 
 #### Controls/Input
-[describe the control scheme used in the game]
+You can control the game through taps which will give you a jump through the form of a physics impulse. 
 
 #### Classes/SKS
 * Classes
